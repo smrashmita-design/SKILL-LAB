@@ -1,0 +1,6 @@
+{
+  "name": "InvoiceIQ",
+  "description": "AI-Powered Invoice and Receipt Data Extraction System with structured Gemini extraction, rule-based validation, side-by-side review, and CSV export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
